@@ -1,0 +1,8 @@
+{
+  "name": "com.w139.deeplink-poc",
+  "version": "1.0.0",
+  "displayName": "W139 Deep Link PoC",
+  "description": "PoC package installed through a Hub-forwarded package-manager deep link",
+  "unity": "6000.0",
+  "author": { "name": "w105sig" }
+}
